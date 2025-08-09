@@ -25,10 +25,11 @@ function App() {
         <button onClick={fetchWeather} className="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600">Get Weather</button>
       </div>
       {weather && (
-        <div className="bg-white p-6 rounded shadow-md text-center w-72">
-          <h2 className="text-2xl font-bold mb-2">{weather.name}</h2>
+        <div className="bg-white p-6 rounded  shadow-md text-center w-72">
+          <h2 className="text-2xl font-bold   mb-2">{weather.name}</h2>
           <p className="text-xl">{weather.main.temp} °C</p>
           <p>{weather.weather[0].description}</p>
+         
           <img src={`http://openweathermap.org/img/wn/${weather.weather[0].icon}@2x.png`} alt="weather icon" className="mx-auto mt-2"/>
         </div>
       )}
